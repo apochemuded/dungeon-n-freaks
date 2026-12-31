@@ -3,3 +3,27 @@ databaseChangeLog:
       file: db/changelog/001-create-users-table.sql
   - include:
       file: db/changelog/002-create-user-identities-table.sql
+  - include:
+      file: db/changelog/003-create-rule-systems-table.sql
+  - include:
+      file: db/changelog/004-create-rule-versions-table.sql
+  - include:
+      file: db/changelog/005-create-spells-table.sql
+  - include:
+      file: db/changelog/006-create-spell-versions-table.sql
+  - include:
+      file: db/changelog/007-create-campaigns-table.sql
+  - include:
+      file: db/changelog/008-create-campaign-members-table.sql
+  - include:
+      file: db/changelog/009-create-campaign-invites-table.sql
+  - include:
+      file: db/changelog/010-create-character-templates-table.sql
+  - include:
+      file: db/changelog/011-create-characters-table.sql
+  - include:
+      file: db/changelog/012-create-character-stats-table.sql
+  - include:
+      file: db/changelog/013-create-character-spells-table.sql
+  - include:
+      file: db/changelog/014-create-dice-rolls-table.sql
